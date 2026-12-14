@@ -1,0 +1,6 @@
+{
+  "name": "How We Work — Client Process",
+  "description": "Interactive five-step client journey section for web development, business automation, and web app design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

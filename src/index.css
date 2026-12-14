@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --page-bg: #f8f9fc;
+    --alt-bg: #eef1f7;
+    --card-bg: #ffffff;
+    --menu-bg: #eef1f7;
+    --text-primary: #161b24;
+    --text-secondary: #4e586b;
+    --accent: #6b5ce7;
+    --accent-soft: rgba(107, 92, 231, 0.14);
+    --hairline: rgba(22, 27, 36, 0.09);
+    --card-shadow:
+      0 24px 48px -18px rgba(22, 27, 36, 0.12),
+      0 6px 16px -6px rgba(22, 27, 36, 0.06);
+    --plane-shadow:
+      0 20px 36px -10px rgba(22, 27, 36, 0.18),
+      0 4px 12px -4px rgba(107, 92, 231, 0.15);
+  }
+
+  .dark {
+    --page-bg: #1b2029;
+    --alt-bg: #222936;
+    --card-bg: #2a3240;
+    --menu-bg: #222936;
+    --text-primary: #f3f5f8;
+    --text-secondary: #b4bdcc;
+    --accent: #a99bff;
+    --accent-soft: rgba(169, 155, 255, 0.18);
+    --hairline: rgba(243, 245, 248, 0.1);
+    --card-shadow:
+      0 28px 56px -18px rgba(7, 10, 16, 0.65),
+      0 8px 20px -6px rgba(7, 10, 16, 0.45);
+    --plane-shadow:
+      0 24px 42px -12px rgba(7, 10, 16, 0.72),
+      0 6px 18px -4px rgba(169, 155, 255, 0.18);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.perspective-stage {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
